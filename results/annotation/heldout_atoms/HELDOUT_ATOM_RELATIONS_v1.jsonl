@@ -1,0 +1,480 @@
+{"release_example_id": "tfb_ex_0001", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0002", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0003", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0004", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0005", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0006", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0007", "construction_target": "contradicted", "atom_count": 1, "atom_relations": ["contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0008", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0009", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0010", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0011", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0012", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0013", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0014", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0015", "construction_target": "contradicted", "atom_count": 1, "atom_relations": ["contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0016", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0017", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0018", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0019", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0020", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0021", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0022", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0023", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0024", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0025", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0026", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0027", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0028", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0029", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0030", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0031", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0032", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0033", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0034", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0035", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0036", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0037", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0038", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0039", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0040", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0041", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0042", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0043", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0044", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0045", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0046", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0047", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0048", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0049", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0050", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0051", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0052", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0053", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0054", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0055", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0056", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0057", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0058", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0059", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0060", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0061", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0062", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0063", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0064", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0065", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0066", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0067", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0068", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0069", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0070", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0071", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0072", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0073", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0074", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0075", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0076", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0077", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0078", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0079", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0080", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0081", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0082", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0083", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0084", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0085", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0086", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0087", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0088", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0089", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0090", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0091", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0092", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0093", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0094", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0095", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0096", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0097", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0098", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0099", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0100", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0101", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0102", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0103", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0104", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0105", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0106", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0107", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0108", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0109", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0110", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0111", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0112", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0113", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0114", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0115", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0116", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0117", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0118", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0119", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0120", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0121", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0122", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0123", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0124", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0125", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0126", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0127", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0128", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0129", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0130", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0131", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0132", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0133", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0134", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0135", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0136", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0137", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0138", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0139", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0140", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0141", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0142", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0143", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0144", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0145", "construction_target": "supported", "atom_count": 1, "atom_relations": ["entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0146", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0147", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0148", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0149", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0150", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0151", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0152", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0153", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0154", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0155", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0156", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0157", "construction_target": "supported", "atom_count": 1, "atom_relations": ["entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0158", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0159", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0160", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0161", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0162", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0163", "construction_target": "contradicted", "atom_count": 1, "atom_relations": ["contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0164", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0165", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0166", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0167", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0168", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0169", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0170", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0171", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0172", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0173", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0174", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0175", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0176", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0177", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0178", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0179", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0180", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0181", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0182", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0183", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0184", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0185", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0186", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0187", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0188", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0189", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0190", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0191", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0192", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0193", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0194", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0195", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0196", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0197", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0198", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0199", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0200", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0201", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0202", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0203", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0204", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0205", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0206", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0207", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0208", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0209", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0210", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0211", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0212", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0213", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0214", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0215", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0216", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0217", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0218", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0219", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0220", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0221", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0222", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0223", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0224", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0225", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0226", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0227", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0228", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0229", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0230", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0231", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0232", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0233", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0234", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0235", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0236", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0237", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0238", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0239", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0240", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0241", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0242", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0243", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0244", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0245", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0246", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0247", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0248", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0249", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0250", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0251", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0252", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0253", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0254", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0255", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0256", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0257", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0258", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0259", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0260", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0261", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0262", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0263", "construction_target": "contradicted", "atom_count": 1, "atom_relations": ["contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0264", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0265", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0266", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0267", "construction_target": "contradicted", "atom_count": 1, "atom_relations": ["contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0268", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0269", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0270", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0271", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0272", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0273", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0274", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0275", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0276", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0277", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0278", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0279", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0280", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0281", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0282", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0283", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0284", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0285", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0286", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0287", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0288", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0289", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0290", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0291", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0292", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0293", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0294", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0295", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0296", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0297", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0298", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0299", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0300", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0301", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0302", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0303", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0304", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0305", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0306", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0307", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0308", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0309", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0310", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0311", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0312", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0313", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0314", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0315", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0316", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0317", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0318", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0319", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0320", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0321", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0322", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0323", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0324", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0325", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0326", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0327", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0328", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0329", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0330", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0331", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0332", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0333", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0334", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0335", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0336", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0337", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0338", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0339", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0340", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0341", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0342", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0343", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0344", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0345", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0346", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0347", "construction_target": "contradicted", "atom_count": 1, "atom_relations": ["contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0348", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0349", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0350", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0351", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0352", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0353", "construction_target": "supported", "atom_count": 1, "atom_relations": ["entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0354", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0355", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0356", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0357", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0358", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0359", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0360", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0361", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0362", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0363", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0364", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0365", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0366", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0367", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0368", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0369", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0370", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0371", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0372", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0373", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0374", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0375", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0376", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0377", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0378", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0379", "construction_target": "contradicted", "atom_count": 1, "atom_relations": ["contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0380", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0381", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0382", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0383", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0384", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0385", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0386", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0387", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0388", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0389", "construction_target": "supported", "atom_count": 1, "atom_relations": ["entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0390", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0391", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0392", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0393", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0394", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0395", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0396", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0397", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0398", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0399", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0400", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0401", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0402", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0403", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0404", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0405", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0406", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0407", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0408", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0409", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0410", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0411", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0412", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0413", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0414", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0415", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0416", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0417", "construction_target": "supported", "atom_count": 1, "atom_relations": ["entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0418", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0419", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0420", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0421", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0422", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0423", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0424", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0425", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0426", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0427", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0428", "construction_target": "unverifiable", "atom_count": 3, "atom_relations": ["not_in_context", "not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0429", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0430", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0431", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0432", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0433", "construction_target": "supported", "atom_count": 1, "atom_relations": ["entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0434", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0435", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0436", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0437", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0438", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0439", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0440", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0441", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0442", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0443", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0444", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0445", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0446", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0447", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0448", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0449", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0450", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0451", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0452", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0453", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0454", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0455", "construction_target": "contradicted", "atom_count": 3, "atom_relations": ["contradicted", "contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0456", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0457", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0458", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0459", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0460", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "remediated_v0.4"}
+{"release_example_id": "tfb_ex_0461", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0462", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0463", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0464", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0465", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0466", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0467", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0468", "construction_target": "unverifiable", "atom_count": 1, "atom_relations": ["not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0469", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0470", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0471", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0472", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0473", "construction_target": "supported", "atom_count": 2, "atom_relations": ["entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0474", "construction_target": "partially_supported", "atom_count": 2, "atom_relations": ["entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0475", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0476", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0477", "construction_target": "supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "entailed"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0478", "construction_target": "partially_supported", "atom_count": 3, "atom_relations": ["entailed", "entailed", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0479", "construction_target": "contradicted", "atom_count": 2, "atom_relations": ["contradicted", "contradicted"], "source": "constructor_accepted"}
+{"release_example_id": "tfb_ex_0480", "construction_target": "unverifiable", "atom_count": 2, "atom_relations": ["not_in_context", "not_in_context"], "source": "constructor_accepted"}
