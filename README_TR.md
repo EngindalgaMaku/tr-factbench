@@ -60,7 +60,7 @@ Gold-480 ayrı bir held-out kümedir; train, DEV960 ve Dev600 ile örtüşmez.
 
 Alan bazlı preview görünümleri `data/evaluation/preview_v0.1/domain/` altında yer alır.
 
-Her `context_id` tam olarak dört iddiayla eşleştirilmiştir: bir `supported`, bir `partially_supported`, bir `contradicted` ve bir `unverifiable` örneği. Bu gruplu tasarımda kaynak pasaj sabit tutulurken bağlam ile iddia arasındaki olgusal ilişki değiştirilir.
+Her `context_id`, bir `supported`, bir `partially_supported`, bir `contradicted` ve bir `unverifiable` örneğini hedefleyecek biçimde hazırlanmış dört iddiayla eşleştirilmiştir. İnsan incelemesinden sonra birkaç grup her sınıftan birer iddia içermemektedir (DEV960 2/240, Dev600 3/150, held-out 1/120; eğitim 0). Bu gruplu tasarımda kaynak pasaj sabit tutulurken bağlam ile iddia arasındaki olgusal ilişki değiştirilir.
 
 `data/derived/` altındaki dosyalar ana bölümlerin deterministik alt kümeleri veya birleşimleridir. Alan aktarımı ve veri bileşimi deneylerinde kullanılırlar; benchmarka **yeni örnek eklemezler**.
 
@@ -469,6 +469,16 @@ Atıf bilgisi [`CITATION.cff`](CITATION.cff) dosyasındadır.
 | v1.0.0 | Atıf yapılabilir ilk sürüm: dört dondurulmuş bölüm ve Gold-480 held-out seti. Held-out sette gerçek kurum, şirket ve kişi adları tasarım gereği gruba özel rumuzlarla maskelendi. Eğitim ve geliştirme bölümleri maskelenmedi. |
 | v1.1.0 | Tartışmalı 48 held-out örneği için üçüncü annotatör paketi ve duyarlılık analizi. Veri dosyaları değişmedi. |
 | v1.2.0 | Eğitim bölümünün incelenmesinde, bir kısmı çelişen veya doğrulanamaz iddialarda geçen özel şirket, marka ve kişi adları bulundu. Held-out setin maskeleme politikası bu adlara genişletildi (47 bağlam grubu, 188 örnek). Etiketler, kimlikler ve diğer metinler değişmedi; geliştirme ve held-out setleri v1.1.0 ile aynıdır. Kamu otoriteleri, mahkemeler, kanunlar, kamu sistemleri ve yer adları, pasajları anlamak için gerekli olduğundan korundu. Önceki sürümler depo geçmişinde ve Zenodo'da durmaktadır; lütfen v1.2.0 veya sonrasını kullanın. Ayrıntılar ve kontrol eğitimi [`CHANGELOG.md`](CHANGELOG.md) dosyasındadır. |
+
+### Sorumluluk reddi
+
+TR-FactBench, olgusal doğrulama sistemlerini değerlendirmek için hazırlanmış bir araştırma veri setidir. Kullanmadan önce lütfen aşağıdakileri okuyun.
+
+- **İddialar olgu beyanı değil, kurgulanmış test örnekleridir.** Sorular ve iddialar dil modeli desteğiyle taslak hâlinde hazırlanmış, ardından yazar tarafından düzenlenmiştir. `contradicted` ve `unverifiable` iddialar tasarım gereği bağlamlarına göre yanlış veya desteksizdir; `partially_supported` iddialar da bu tür kısımlar içerir. Veri setindeki hiçbir iddia, etiketi ne olursa olsun, gerçek bir kurum, şirket veya kişi hakkında olgu beyanı ya da yazarların görüşü olarak okunmamalıdır.
+- **Bağlamlar hata içerebilir ve güncelliğini yitirmiş olabilir.** Eğitim ve genel geliştirme bağlamları kamuya açık kaynakların yeniden yazılmış uyarlamalarıdır ve özgün metnin ifadesinden veya anlamından farklılaşabilir. Kaynak belgeler erişim tarihinden sonra değişmiş olabilir. Etiketler yalnızca iddia ile birlikte verilen bağlam arasındaki ilişkiyi tanımlar; özgün kaynağın ya da iddianın gerçek dünyada doğru olup olmadığı hakkında bir yargı içermez.
+- **Maskeleme eksik kalmış olabilir.** Held-out kümede gerçek kurum, şirket ve kişi adları, eğitim kümesinde ise 47 bağlam grubundaki özel şirket, marka ve kişi adları (v1.2.0) takma adlarla değiştirilmiştir. Kamu otoriteleri, kanunlar ve yer adları korunmuştur. Yapılan denetimlere rağmen bazı adlar gözden kaçmış olabilir. Böyle bir ad bulursanız lütfen aşağıdaki içerik kaldırma politikasıyla bildirin; bir sonraki sürümde maskelenir veya çıkarılır.
+- **Profesyonel tavsiye değildir.** Veriler hukuki, tıbbi veya finansal bilgi ya da tavsiye kaynağı olarak kullanılmamalıdır.
+- **Garanti verilmez.** Veri seti doğruluk, eksiksizlik veya belirli bir amaca uygunluk dâhil hiçbir garanti olmaksızın "olduğu gibi" sunulmaktadır. Yürürlükteki hukukun izin verdiği ölçüde yazarlar, verilerin kullanımından veya verilere dayanılarak alınan kararlardan sorumlu tutulamaz.
 
 ### İçerik kaldırma politikası
 

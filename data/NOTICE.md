@@ -19,3 +19,7 @@ source terms.
 Stress-set contexts include source URLs and retrieval metadata.
 
 TR-FactBench redistributes context passages taken or adapted from publicly accessible Turkish sources. If you hold rights in a source text, or represent an organization or person named in the data, and object to its redistribution here, please open an issue at https://github.com/EngindalgaMaku/tr-factbench/issues or e-mail the maintainer (mackaengin@gmail.com), identifying the affected `context_id`, example identifier, or source. We will acknowledge the request, remove the affected passages together with their claims from the next release, and record the removal in the changelog. Where possible, we will also ask the archive to restrict access to earlier versions.
+
+## Disclaimer
+
+Claims and questions are constructed test items drafted with language-model assistance; `contradicted`, `unverifiable`, and parts of `partially_supported` claims are false or unsupported by design. No claim is a statement of fact about any real institution, company, or person. Contexts may contain errors or be outdated, and entity masking may be incomplete. The data is not legal, medical, or financial advice and is provided "as is", without warranty. See the Disclaimer section of `README.md`.

@@ -80,7 +80,7 @@ Gold-480 is a separate held-out set; it does not overlap train, DEV960, or Dev60
 
 Domain-specific preview views are available under `data/evaluation/preview_v0.1/domain/`.
 
-Each `context_id` is paired with exactly four claims: one `supported`, one `partially_supported`, one `contradicted`, and one `unverifiable` example. This grouped design keeps the source passage fixed while varying the factual relation between context and claim.
+Each `context_id` is paired with four claims, constructed to target one `supported`, one `partially_supported`, one `contradicted`, and one `unverifiable` example. After human review, a few groups no longer contain one claim of each label (DEV960 2/240, Dev600 3/150, held-out 1/120; training 0). This grouped design keeps the source passage fixed while varying the factual relation between context and claim.
 
 Files under `data/derived/` are deterministic subsets or combinations of the primary splits. They support domain-transfer and data-composition experiments but **do not add new examples** to the benchmark.
 
@@ -499,6 +499,16 @@ Completed:
 - Code: MIT (`LICENSE`)
 - Project-created claims, questions, labels, and metadata: CC BY 4.0 (`data/DATA_LICENSE.md`)
 - Context passages: source-dependent rights (`data/NOTICE.md`, `data/sources_manifest.csv`)
+
+### Disclaimer
+
+TR-FactBench is a research dataset for evaluating factuality-verification systems. Please read the following before using it.
+
+- **Claims are constructed test items, not statements of fact.** Questions and claims were drafted with language-model assistance and then edited by the author. By design, `contradicted` and `unverifiable` claims are false or unsupported with respect to their context, and `partially_supported` claims contain such parts. No claim in the dataset, whatever its label, should be read as a statement of fact about a real institution, company, or person, or as an opinion of the authors.
+- **Contexts may contain errors and may be outdated.** Training and general-development contexts are rewritten adaptations of public sources and may differ from the original wording or meaning. Source documents may have changed since retrieval. Labels describe only the relation between a claim and the context given with it; they say nothing about whether the original source or the claim is true in the real world.
+- **Masking may be incomplete.** Names of real institutions, companies, and persons were replaced with aliases in the held-out set, and names of private companies, brands, and private persons in 47 training context groups (v1.2.0). Public authorities, laws, and places were kept. Despite these checks, some names may have been missed. If you find one, please report it under the content removal policy below and it will be masked or removed in the next release.
+- **Not professional advice.** The data must not be used as a source of legal, medical, or financial information or advice.
+- **No warranty.** The dataset is provided "as is", without warranty of any kind, including accuracy, completeness, or fitness for a particular purpose. To the extent permitted by applicable law, the authors accept no liability for any use of the data or for decisions based on it.
 
 ### Content removal (takedown) policy
 

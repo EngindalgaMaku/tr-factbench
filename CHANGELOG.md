@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Documentation: added a disclaimer (constructed claims, possible errors and incomplete masking, no professional advice, no warranty) to `README.md`, `README_TR.md`, `DATA_CARD.md`, and `data/NOTICE.md`.
+- Documentation: the one-claim-per-label group statement now reports the groups changed by human review. Data files are unchanged.
+
 ## v1.2.0 (2026-11)
 
 - **Entity masking in the training split.** In v1.0.0 and v1.1.0 only the held-out set was masked, by design; a review of the training split found private names, some in contradicted or unverifiable claims. Names of private companies, brands, and private persons in 47 training context groups (188 instances; contexts, questions, and claims) were replaced with typed aliases local to each group (for example *Banka A*, *Şirket B*, *Portföy Şirketi A*, *Aracı Kurum A*, *Kişi A*), following the masking policy of the held-out set. Labels, identifiers, group structure, and all other text are unchanged. Public authorities, courts, laws, public systems, international organizations, places, and historical figures were not masked.
