@@ -1,0 +1,140 @@
+{
+ "note": "same analyzer run as script 94 / Table 18",
+ "heldout_encoder_error_by_label_and_marker": {
+  "supported": {
+   "any": {
+    "errors": 5,
+    "n": 120,
+    "rate": 0.042
+   },
+   "able": {
+    "errors": 1,
+    "n": 44,
+    "rate": 0.023
+   },
+   "no_able": {
+    "errors": 4,
+    "n": 76,
+    "rate": 0.053
+   },
+   "none_of_three": {
+    "errors": 3,
+    "n": 57,
+    "rate": 0.053
+   },
+   "neg": {
+    "errors": 0,
+    "n": 23,
+    "rate": 0.0
+   }
+  },
+  "partially_supported": {
+   "any": {
+    "errors": 16,
+    "n": 119,
+    "rate": 0.134
+   },
+   "able": {
+    "errors": 0,
+    "n": 39,
+    "rate": 0.0
+   },
+   "no_able": {
+    "errors": 16,
+    "n": 80,
+    "rate": 0.2
+   },
+   "none_of_three": {
+    "errors": 11,
+    "n": 53,
+    "rate": 0.208
+   },
+   "neg": {
+    "errors": 2,
+    "n": 24,
+    "rate": 0.083
+   }
+  },
+  "contradicted": {
+   "any": {
+    "errors": 24,
+    "n": 121,
+    "rate": 0.198
+   },
+   "able": {
+    "errors": 4,
+    "n": 19,
+    "rate": 0.211
+   },
+   "no_able": {
+    "errors": 20,
+    "n": 102,
+    "rate": 0.196
+   },
+   "none_of_three": {
+    "errors": 14,
+    "n": 59,
+    "rate": 0.237
+   },
+   "neg": {
+    "errors": 6,
+    "n": 45,
+    "rate": 0.133
+   }
+  },
+  "unverifiable": {
+   "any": {
+    "errors": 36,
+    "n": 120,
+    "rate": 0.3
+   },
+   "able": {
+    "errors": 3,
+    "n": 9,
+    "rate": 0.333
+   },
+   "no_able": {
+    "errors": 33,
+    "n": 111,
+    "rate": 0.297
+   },
+   "none_of_three": {
+    "errors": 27,
+    "n": 93,
+    "rate": 0.29
+   },
+   "neg": {
+    "errors": 6,
+    "n": 11,
+    "rate": 0.545
+   }
+  },
+  "all": {
+   "any": {
+    "errors": 81,
+    "n": 480,
+    "rate": 0.169
+   },
+   "able": {
+    "errors": 8,
+    "n": 111,
+    "rate": 0.072
+   },
+   "no_able": {
+    "errors": 73,
+    "n": 369,
+    "rate": 0.198
+   },
+   "none_of_three": {
+    "errors": 55,
+    "n": 262,
+    "rate": 0.21
+   },
+   "neg": {
+    "errors": 14,
+    "n": 103,
+    "rate": 0.136
+   }
+  }
+ }
+}
