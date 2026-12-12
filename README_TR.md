@@ -469,6 +469,7 @@ Atıf bilgisi [`CITATION.cff`](CITATION.cff) dosyasındadır.
 | v1.0.0 | Atıf yapılabilir ilk sürüm: dört dondurulmuş bölüm ve Gold-480 held-out seti. Held-out sette gerçek kurum, şirket ve kişi adları tasarım gereği gruba özel rumuzlarla maskelendi. Eğitim ve geliştirme bölümleri maskelenmedi. |
 | v1.1.0 | Tartışmalı 48 held-out örneği için üçüncü annotatör paketi ve duyarlılık analizi. Veri dosyaları değişmedi. |
 | v1.2.0 | Eğitim bölümünün incelenmesinde, bir kısmı çelişen veya doğrulanamaz iddialarda geçen özel şirket, marka ve kişi adları bulundu. Held-out setin maskeleme politikası bu adlara genişletildi (47 bağlam grubu, 188 örnek). Etiketler, kimlikler ve diğer metinler değişmedi; geliştirme ve held-out setleri v1.1.0 ile aynıdır. Kamu otoriteleri, mahkemeler, kanunlar, kamu sistemleri ve yer adları, pasajları anlamak için gerekli olduğundan korundu. Önceki sürümler depo geçmişinde ve Zenodo'da durmaktadır; lütfen v1.2.0 veya sonrasını kullanın. Ayrıntılar ve kontrol eğitimi [`CHANGELOG.md`](CHANGELOG.md) dosyasındadır. |
+| v1.2.1 | Held-out kümesinin atom ilişkileri ile dergi makalesinde kullanılan çözümleme betikleri eklendi. Veri dosyaları v1.2.0 ile aynıdır. |
 
 ### Sorumluluk reddi
 

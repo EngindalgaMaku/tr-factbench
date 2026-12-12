@@ -1,7 +1,12 @@
 # Changelog
 
-## Unreleased
+## v1.2.1 (2026-12)
 
+Data files are unchanged from v1.2.0; this release adds files that the LRE manuscript refers to.
+
+- Held-out atom relations: the atom-level relations recorded during construction for every held-out claim (`results/annotation/heldout_atoms/HELDOUT_ATOM_RELATIONS_v1.jsonl`).
+- Analysis scripts and outputs used in the manuscript: development similarity sensitivity (`scripts/97b_dev_similarity_sensitivity.py`), Turkish marker strata from a single analyzer run (`scripts/98c_turkish_strata_consistent.py`, `results/statistics/POST_REVIEW_TURKISH_STRATA_v2.json`), and second-review analyses (`scripts/99b_post_review_r2.py`, `results/statistics/POST_REVIEW_R2_v1.json`).
+- LLM baselines: optional `--endpoint` for OpenAI-compatible servers (for example Ollama).
 - Documentation: added a disclaimer (constructed claims, possible errors and incomplete masking, no professional advice, no warranty) to `README.md`, `README_TR.md`, `DATA_CARD.md`, and `data/NOTICE.md`.
 - Documentation: the one-claim-per-label group statement now reports the groups changed by human review. Data files are unchanged.
 
