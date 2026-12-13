@@ -498,6 +498,7 @@ Completed:
 | v1.2.0 | A review of the training split found names of private companies, brands, and private persons, some of them in contradicted or unverifiable claims. The masking policy of the held-out set was extended to these names in 47 training context groups (188 instances). Labels, identifiers, and all other text are unchanged; the development and held-out sets are identical to v1.1.0. Public authorities, courts, laws, public systems, and places are kept because the passages cannot be read without them. Earlier versions remain in the repository history and on Zenodo; please use v1.2.0 or later. Details and a control retraining are in [`CHANGELOG.md`](CHANGELOG.md). |
 | v1.2.1 | Adds the held-out atom relations and the analysis scripts used in the journal article. Data files are unchanged from v1.2.0. |
 | v1.2.2 | Adds a shuffled evaluation view of Gold-480 without IDs or labels, with a scoring script, because row order and IDs of the frozen file reveal the label. Adds the predictions of the post-review encoder runs and pins the training file that each retraining script expects. Data files are unchanged from v1.2.0. |
+| v1.2.3 | Adds the script and output of the post hoc atom-consistency analysis, which derives a label from each prompted model's own atom relations and compares it with the reported label. Data files are unchanged from v1.2.0. |
 
 ## Licensing and citation
 

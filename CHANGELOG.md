@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.3 (2026-12)
+
+Data files are unchanged from v1.2.0.
+
+- **Atom-consistency analysis.** `scripts/102_atom_consistency.py` reapplies the four-way decision rule of the original LLM prompts (`llm_baselines/prompts/system_tr_v1.txt`) to each prompted model's own atom relations and compares the derived label with the reported label, on Gold-480 and on the pre-review general and stress development files. The analysis is post hoc and uses only released responses, with no new inference. Its output is `results/statistics/ATOM_CONSISTENCY_v1.json`. On Gold-480, zero-shot GPT-4.1 mini rises from 0.762 to 0.971 Macro-F1 under the derived labels, and its gain from eight demonstrations falls from 0.148 to 0.006. The reported results are unchanged.
+
 ## v1.2.2 (2026-12)
 
 Data files are unchanged from v1.2.0.

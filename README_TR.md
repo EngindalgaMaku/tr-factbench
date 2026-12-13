@@ -474,6 +474,7 @@ Atıf bilgisi [`CITATION.cff`](CITATION.cff) dosyasındadır.
 | v1.2.0 | Eğitim bölümünün incelenmesinde, bir kısmı çelişen veya doğrulanamaz iddialarda geçen özel şirket, marka ve kişi adları bulundu. Held-out setin maskeleme politikası bu adlara genişletildi (47 bağlam grubu, 188 örnek). Etiketler, kimlikler ve diğer metinler değişmedi; geliştirme ve held-out setleri v1.1.0 ile aynıdır. Kamu otoriteleri, mahkemeler, kanunlar, kamu sistemleri ve yer adları, pasajları anlamak için gerekli olduğundan korundu. Önceki sürümler depo geçmişinde ve Zenodo'da durmaktadır; lütfen v1.2.0 veya sonrasını kullanın. Ayrıntılar ve kontrol eğitimi [`CHANGELOG.md`](CHANGELOG.md) dosyasındadır. |
 | v1.2.1 | Held-out kümesinin atom ilişkileri ile dergi makalesinde kullanılan çözümleme betikleri eklendi. Veri dosyaları v1.2.0 ile aynıdır. |
 | v1.2.2 | Dondurulmuş dosyada satır sırası ve kimlik etiketi ele verdiği için Gold-480'in kimlik ve etiket içermeyen karıştırılmış bir değerlendirme görünümü ve puanlama betiği eklendi. Yayım sonrası kodlayıcı çalıştırmalarının tahminleri eklendi ve yeniden eğitim betiklerinin beklediği eğitim dosyası sabitlendi. Veri dosyaları v1.2.0 ile aynıdır. |
+| v1.2.3 | Sonradan yapılan atom tutarlılığı çözümlemesinin betiği ve çıktısı eklendi. Çözümleme, her istemli modelin kendi atom ilişkilerinden bir etiket türetir ve bunu modelin bildirdiği etiketle karşılaştırır. Veri dosyaları v1.2.0 ile aynıdır. |
 
 ### Sorumluluk reddi
 
