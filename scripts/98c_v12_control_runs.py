@@ -27,6 +27,7 @@ spec.loader.exec_module(pr)
 
 pr.OUT_DIR = ROOT / "runs" / "post_review_v12"
 pr.TRAIN = ROOT / "data" / "primary" / "train.jsonl"          # v1.2.0 (masked)
+TRAIN_V120_SHA256 = "74c2ff0f45130aac0738c0bd3488bed8c3528ea0ba95b171ffb6655bdcb01653"  # v1.2.0 = v1.2.1 = v1.2.2
 SUMMARY = ROOT / "results" / "statistics" / "POST_REVIEW_V12_CONTROL_v1.json"
 V11_RUNS = ROOT / "runs" / "post_review"
 TARGET, MAX_SEED, COLLAPSE_SHARE = 5, 60, 0.95
@@ -78,6 +79,10 @@ def summarize():
 
 
 def main():
+    import hashlib
+    import sys
+    if hashlib.sha256(pr.TRAIN.read_bytes()).hexdigest() != TRAIN_V120_SHA256:
+        sys.exit(f"{pr.TRAIN} is not the v1.2.0 training split (SHA-256 mismatch)")
     seed = 42
     while summarize() < TARGET and seed <= MAX_SEED:
         run_id = f"V12_FULL_S{seed}"

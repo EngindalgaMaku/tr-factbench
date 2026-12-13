@@ -1,0 +1,44 @@
+{
+ "run_id": "RECHECK_V11_S42",
+ "train_file": "C:\\Users\\Engin Dalga\\Documents\\GitHub\\halusinasyon\\hls_new\\_private_masking_v1.2\\v1.1_originals\\data\\primary\\train.jsonl",
+ "seed": 42,
+ "train_seconds": 825.5,
+ "eval": {
+  "dev_general": {
+   "n": 960,
+   "macro_f1": 0.9034,
+   "accuracy": 0.9031,
+   "per_class_f1": {
+    "supported": 0.9095,
+    "partially_supported": 0.8902,
+    "contradicted": 0.8742,
+    "unverifiable": 0.9399
+   }
+  },
+  "dev_stress": {
+   "n": 600,
+   "macro_f1": 0.8385,
+   "accuracy": 0.8367,
+   "per_class_f1": {
+    "supported": 0.9145,
+    "partially_supported": 0.7833,
+    "contradicted": 0.797,
+    "unverifiable": 0.8593
+   }
+  },
+  "heldout": {
+   "n": 480,
+   "macro_f1": 0.824,
+   "accuracy": 0.825,
+   "per_class_f1": {
+    "supported": 0.9112,
+    "partially_supported": 0.7739,
+    "contradicted": 0.786,
+    "unverifiable": 0.8246
+   },
+   "groups_all_correct": 50,
+   "n_groups": 120
+  },
+  "adapter": "runs\\recheck_v11\\RECHECK_V11_S42\\ckpt\\electra-base-turkish-cased-discriminator\\multidomain\\seed_42\\best_model"
+ }
+}

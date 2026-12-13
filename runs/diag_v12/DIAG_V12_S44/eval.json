@@ -1,0 +1,43 @@
+{
+ "run_id": "DIAG_V12_S44",
+ "train_file": "C:\\Users\\Engin Dalga\\Documents\\GitHub\\halusinasyon\\hls_new\\tr-factbench-v0.1.0-preview\\data\\primary\\train.jsonl",
+ "seed": 44,
+ "eval": {
+  "dev_general": {
+   "n": 960,
+   "macro_f1": 0.8963,
+   "accuracy": 0.8958,
+   "per_class_f1": {
+    "supported": 0.9122,
+    "partially_supported": 0.8654,
+    "contradicted": 0.8621,
+    "unverifiable": 0.9454
+   }
+  },
+  "dev_stress": {
+   "n": 600,
+   "macro_f1": 0.8499,
+   "accuracy": 0.8483,
+   "per_class_f1": {
+    "supported": 0.9215,
+    "partially_supported": 0.7845,
+    "contradicted": 0.7795,
+    "unverifiable": 0.9141
+   }
+  },
+  "heldout": {
+   "n": 480,
+   "macro_f1": 0.8472,
+   "accuracy": 0.8479,
+   "per_class_f1": {
+    "supported": 0.9213,
+    "partially_supported": 0.7969,
+    "contradicted": 0.7945,
+    "unverifiable": 0.8761
+   },
+   "groups_all_correct": 58,
+   "n_groups": 120
+  },
+  "adapter": "runs\\diag_v12\\DIAG_V12_S44\\ckpt\\electra-base-turkish-cased-discriminator\\multidomain\\seed_44\\best_model"
+ }
+}

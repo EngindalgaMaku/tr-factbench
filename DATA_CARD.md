@@ -58,6 +58,8 @@ The recommended reviewed preview files are `data/evaluation/preview_v0.1/dev_gen
 
 `data/evaluation/gold_v1.0/` is a frozen 480-example dual-annotator gold set (120 context groups). Annotators A and B each labelled 480/480 independently. Raw agreement is 432/480 (90.00%, Cohen's κ = 0.8666). The 48 disagreements were adjudicated; the canonical file is `gold_v1.0/gold/TR-FactBench_controlled480_GOLD_v1.0.jsonl`. Raw annotator files, agreement tables, adjudication log, and provenance sit in the same package.
 
+**Evaluation view (from v1.2.2).** In the canonical file the four claims of each context follow a fixed label order, and the ID number follows the same cycle, so row position or ID reveals the label. Use `data/evaluation/gold_v1.0_eval_view/` (shuffled, no IDs or labels) as the input for new evaluations, process each example on its own, and score with `scripts/101_score_gold_eval_view.py`. The canonical file is unchanged, and the reported results are not affected.
+
 ### Train prefix-150 silver audit (frozen 2026-09-20)
 
 A predeclared freeze of the first 150 context groups of the seed-42 shuffle of the full `train_4800` blind pack:

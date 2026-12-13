@@ -82,3 +82,11 @@ scripts/45_build_train_4800_blind_pack.py
 # Construction records: internal (contain unmasked entities/alias maps), not for public release
 data/construction_records/**/*.zip
 data/construction_records/**/*.csv
+
+# ─── Post-review encoder runs (v1.2.2): publish eval.json and predictions, not weights ─
+runs/post_review/**/ckpt/
+runs/post_review_v12/**/ckpt/
+runs/diag_v12/**/ckpt/
+runs/recheck_v11/**/ckpt/
+# Unmasked v1.1.0 training split, recreated locally for scripts/98_post_review_runs.py. Never publish.
+data/primary/train_v1.1.0.jsonl

@@ -1,0 +1,43 @@
+{
+ "run_id": "DIAG_HALF1_S42",
+ "train_file": "C:\\Users\\Engin Dalga\\Documents\\GitHub\\halusinasyon\\hls_new\\_private_masking_v1.2\\diag\\DIAG_HALF1_S42_train.jsonl",
+ "seed": 42,
+ "eval": {
+  "dev_general": {
+   "n": 960,
+   "macro_f1": 0.888,
+   "accuracy": 0.8875,
+   "per_class_f1": {
+    "supported": 0.8844,
+    "partially_supported": 0.8743,
+    "contradicted": 0.873,
+    "unverifiable": 0.9204
+   }
+  },
+  "dev_stress": {
+   "n": 600,
+   "macro_f1": 0.8378,
+   "accuracy": 0.8333,
+   "per_class_f1": {
+    "supported": 0.8664,
+    "partially_supported": 0.7828,
+    "contradicted": 0.8429,
+    "unverifiable": 0.8593
+   }
+  },
+  "heldout": {
+   "n": 480,
+   "macro_f1": 0.8563,
+   "accuracy": 0.8562,
+   "per_class_f1": {
+    "supported": 0.9516,
+    "partially_supported": 0.7985,
+    "contradicted": 0.8053,
+    "unverifiable": 0.87
+   },
+   "groups_all_correct": 60,
+   "n_groups": 120
+  },
+  "adapter": "runs\\diag_v12\\DIAG_HALF1_S42\\ckpt\\electra-base-turkish-cased-discriminator\\multidomain\\seed_42\\best_model"
+ }
+}

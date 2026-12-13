@@ -39,7 +39,25 @@ OUT_DIR = ROOT / "runs" / "post_review"
 SUMMARY = ROOT / "results" / "statistics" / "POST_REVIEW_ENCODER_RUNS_v1.json"
 MODEL = "dbmdz/electra-base-turkish-cased-discriminator"
 LABELS = ["supported", "partially_supported", "contradicted", "unverifiable"]
-TRAIN = ROOT / "data/primary/train.jsonl"
+# The reported post-review runs used the v1.1.0 training split (before entity masking).
+# From v1.2.0 on, data/primary/train.jsonl is masked, so these runs need the v1.1.0 file:
+#   git show v1.1.0:data/primary/train.jsonl > data/primary/train_v1.1.0.jsonl
+# or take it from the v1.1.0 archive on Zenodo (https://doi.org/10.5281/zenodo.23605086).
+# Set TFB_TRAIN_FILE to use another file on purpose (the hash check is then skipped).
+import hashlib
+import os
+TRAIN_V110_SHA256 = "06068bedfef32f66be10ffe61487c591d6189882f6e38665dd8bcc1281b94b17"
+TRAIN = Path(os.environ.get("TFB_TRAIN_FILE", ROOT / "data/primary/train_v1.1.0.jsonl"))
+
+
+def check_train_file():
+    if "TFB_TRAIN_FILE" in os.environ:
+        print(f"[warn] using TFB_TRAIN_FILE={TRAIN}; results may differ from the reported v1.1.0 runs")
+        return
+    if not TRAIN.exists():
+        sys.exit(f"missing {TRAIN}. Create it with: git show v1.1.0:data/primary/train.jsonl > {TRAIN}")
+    if hashlib.sha256(TRAIN.read_bytes()).hexdigest() != TRAIN_V110_SHA256:
+        sys.exit(f"{TRAIN} is not the v1.1.0 training split (SHA-256 mismatch)")
 SELECT_DEV = ROOT / "data/evaluation/legacy_experiment_version/dev_general.jsonl"
 EVAL = {
     "dev_general": ROOT / "data/evaluation/preview_v0.1/dev_general.jsonl",
@@ -154,6 +172,7 @@ def summarize():
 
 
 def main():
+    check_train_file()
     wanted = set(sys.argv[1:])
     print(f"device: {DEVICE}")
     if DEVICE != "cuda":

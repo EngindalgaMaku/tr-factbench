@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.2 (2026-12)
+
+Data files are unchanged from v1.2.0.
+
+- **Shuffled evaluation view of Gold-480.** In the frozen gold file the four claims of each context follow the order supported, partially supported, contradicted, unverifiable, and the ID number gives the same cycle, so row position or ID reveals the label (479 of 480 final labels). The reported results are not affected: the encoder input held only context, question, and claim, and the LLM requests held no ID or label (verified against the SHA-256 hashes in the run records). The frozen file is unchanged. New: `data/evaluation/gold_v1.0_eval_view/` (shuffled rows with new `eval_id` values, no label or original ID; a separate key for scoring), `scripts/100_build_gold_eval_view.py`, and `scripts/101_score_gold_eval_view.py`. Scoring the frozen encoder predictions through the view gives the reported 0.830 Macro-F1.
+- **Post-review encoder runs.** `eval.json` and prediction files of the runs in `runs/post_review/`, `runs/post_review_v12/`, `runs/diag_v12/`, and `runs/recheck_v11/` are now released (weights are not).
+- **Training file pinned in retraining scripts.** `scripts/98_post_review_runs.py` reproduces runs trained on the v1.1.0 training split, which is not masked. It now expects `data/primary/train_v1.1.0.jsonl` (recreate it with `git show v1.1.0:data/primary/train.jsonl`; it is git-ignored) and checks its SHA-256. `scripts/98c_v12_control_runs.py` checks that `data/primary/train.jsonl` is the v1.2.0 split.
+
 ## v1.2.1 (2026-12)
 
 Data files are unchanged from v1.2.0; this release adds files that the LRE manuscript refers to.

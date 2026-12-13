@@ -1,0 +1,44 @@
+{
+ "run_id": "V12_FULL_S47",
+ "view": "full_input",
+ "seed": 47,
+ "train_seconds": 763.0,
+ "eval": {
+  "dev_general": {
+   "n": 960,
+   "macro_f1": 0.9053,
+   "accuracy": 0.9052,
+   "per_class_f1": {
+    "supported": 0.9121,
+    "partially_supported": 0.8929,
+    "contradicted": 0.8776,
+    "unverifiable": 0.9387
+   }
+  },
+  "dev_stress": {
+   "n": 600,
+   "macro_f1": 0.8765,
+   "accuracy": 0.8767,
+   "per_class_f1": {
+    "supported": 0.9251,
+    "partially_supported": 0.8328,
+    "contradicted": 0.8296,
+    "unverifiable": 0.9184
+   }
+  },
+  "heldout": {
+   "n": 480,
+   "macro_f1": 0.8703,
+   "accuracy": 0.8708,
+   "per_class_f1": {
+    "supported": 0.9249,
+    "partially_supported": 0.8438,
+    "contradicted": 0.8246,
+    "unverifiable": 0.8879
+   },
+   "groups_all_correct": 68,
+   "n_groups": 120
+  },
+  "adapter": "runs\\post_review_v12\\V12_FULL_S47\\ckpt\\electra-base-turkish-cased-discriminator\\multidomain\\seed_47\\best_model"
+ }
+}

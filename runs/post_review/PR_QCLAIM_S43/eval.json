@@ -1,0 +1,44 @@
+{
+ "run_id": "PR_QCLAIM_S43",
+ "view": "question_claim",
+ "seed": 43,
+ "train_seconds": 781.0,
+ "eval": {
+  "dev_general": {
+   "n": 960,
+   "macro_f1": 0.735,
+   "accuracy": 0.7354,
+   "per_class_f1": {
+    "supported": 0.7052,
+    "partially_supported": 0.7575,
+    "contradicted": 0.6951,
+    "unverifiable": 0.7822
+   }
+  },
+  "dev_stress": {
+   "n": 600,
+   "macro_f1": 0.5434,
+   "accuracy": 0.56,
+   "per_class_f1": {
+    "supported": 0.75,
+    "partially_supported": 0.5043,
+    "contradicted": 0.5714,
+    "unverifiable": 0.3478
+   }
+  },
+  "heldout": {
+   "n": 480,
+   "macro_f1": 0.5865,
+   "accuracy": 0.5896,
+   "per_class_f1": {
+    "supported": 0.6424,
+    "partially_supported": 0.5461,
+    "contradicted": 0.5803,
+    "unverifiable": 0.5773
+   },
+   "groups_all_correct": 10,
+   "n_groups": 120
+  },
+  "adapter": "runs\\post_review\\PR_QCLAIM_S43\\ckpt\\electra-base-turkish-cased-discriminator\\multidomain\\seed_43\\best_model"
+ }
+}

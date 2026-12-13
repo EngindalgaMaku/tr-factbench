@@ -1,0 +1,44 @@
+{
+ "run_id": "PR_CLAIM_S42",
+ "view": "claim_only",
+ "seed": 42,
+ "train_seconds": 797.1,
+ "eval": {
+  "dev_general": {
+   "n": 960,
+   "macro_f1": 0.6828,
+   "accuracy": 0.6844,
+   "per_class_f1": {
+    "supported": 0.6789,
+    "partially_supported": 0.7099,
+    "contradicted": 0.6422,
+    "unverifiable": 0.7002
+   }
+  },
+  "dev_stress": {
+   "n": 600,
+   "macro_f1": 0.5546,
+   "accuracy": 0.57,
+   "per_class_f1": {
+    "supported": 0.7443,
+    "partially_supported": 0.5458,
+    "contradicted": 0.5138,
+    "unverifiable": 0.4145
+   }
+  },
+  "heldout": {
+   "n": 480,
+   "macro_f1": 0.5117,
+   "accuracy": 0.5188,
+   "per_class_f1": {
+    "supported": 0.5371,
+    "partially_supported": 0.5497,
+    "contradicted": 0.4839,
+    "unverifiable": 0.4762
+   },
+   "groups_all_correct": 8,
+   "n_groups": 120
+  },
+  "adapter": "runs\\post_review\\PR_CLAIM_S42\\ckpt\\electra-base-turkish-cased-discriminator\\multidomain\\seed_42\\best_model"
+ }
+}

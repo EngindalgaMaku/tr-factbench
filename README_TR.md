@@ -55,8 +55,11 @@ Depoda veri seti, deterministik türev görünümler, eğitim ve değerlendirme 
 - `data/evaluation/preview_v0.1/dev_general.jsonl`
 - `data/evaluation/preview_v0.1/dev_stress.jsonl`
 - dondurulmuş çift-annotator gold kümesi için `data/evaluation/gold_v1.0/`
+- yeni held-out değerlendirmelerinde **girdi** olarak `data/evaluation/gold_v1.0_eval_view/`: aynı 480 örnek, karıştırılmış, kimlik ve etiket içermez; puanlama `scripts/101_score_gold_eval_view.py` ile yapılır (v1.2.2'den itibaren)
 
 Gold-480 ayrı bir held-out kümedir; train, DEV960 ve Dev600 ile örtüşmez.
+
+> **Dondurulmuş gold dosyasında satır sırası.** `TR-FactBench_controlled480_GOLD_v1.0.jsonl` dosyasında her bağlamın dört iddiası desteklenen, kısmen desteklenen, çelişen, doğrulanamaz sırasıyla gelir ve kimlik numarası da aynı döngüyü izler. Satır konumunu veya kimliği gören bir sistem etiketi çıkarabilir. Raporlanan sonuçlar bundan etkilenmez (hiçbir sisteme kimlik, konum veya etiket verilmedi). Yeni değerlendirmelerde `data/evaluation/gold_v1.0_eval_view/` altındaki karıştırılmış görünüm kullanılmalı ve her örnek tek başına işlenmelidir.
 
 Alan bazlı preview görünümleri `data/evaluation/preview_v0.1/domain/` altında yer alır.
 
@@ -470,6 +473,7 @@ Atıf bilgisi [`CITATION.cff`](CITATION.cff) dosyasındadır.
 | v1.1.0 | Tartışmalı 48 held-out örneği için üçüncü annotatör paketi ve duyarlılık analizi. Veri dosyaları değişmedi. |
 | v1.2.0 | Eğitim bölümünün incelenmesinde, bir kısmı çelişen veya doğrulanamaz iddialarda geçen özel şirket, marka ve kişi adları bulundu. Held-out setin maskeleme politikası bu adlara genişletildi (47 bağlam grubu, 188 örnek). Etiketler, kimlikler ve diğer metinler değişmedi; geliştirme ve held-out setleri v1.1.0 ile aynıdır. Kamu otoriteleri, mahkemeler, kanunlar, kamu sistemleri ve yer adları, pasajları anlamak için gerekli olduğundan korundu. Önceki sürümler depo geçmişinde ve Zenodo'da durmaktadır; lütfen v1.2.0 veya sonrasını kullanın. Ayrıntılar ve kontrol eğitimi [`CHANGELOG.md`](CHANGELOG.md) dosyasındadır. |
 | v1.2.1 | Held-out kümesinin atom ilişkileri ile dergi makalesinde kullanılan çözümleme betikleri eklendi. Veri dosyaları v1.2.0 ile aynıdır. |
+| v1.2.2 | Dondurulmuş dosyada satır sırası ve kimlik etiketi ele verdiği için Gold-480'in kimlik ve etiket içermeyen karıştırılmış bir değerlendirme görünümü ve puanlama betiği eklendi. Yayım sonrası kodlayıcı çalıştırmalarının tahminleri eklendi ve yeniden eğitim betiklerinin beklediği eğitim dosyası sabitlendi. Veri dosyaları v1.2.0 ile aynıdır. |
 
 ### Sorumluluk reddi
 
